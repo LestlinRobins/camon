@@ -1,0 +1,17 @@
+{
+  "name": "CamON - Shoot Day Call Sheet",
+  "short_name": "CamON",
+  "description": "Tiny, mobile-first call sheet app for film shoots.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#f4f2ec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
