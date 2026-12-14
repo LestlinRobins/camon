@@ -524,8 +524,6 @@ input:focus {
   padding: 24px 18px 14px;
   background: rgba(244, 242, 236, 0.72);
   backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, black 20px);
   mask-image: linear-gradient(to bottom, transparent, black 20px);
   border-radius: var(--radius-lg);
 }
